@@ -1,22 +1,22 @@
 public class Main {
 
     public static void main(String[] args) {
-        Student s1 = new Student("Aruzhan Bekova", "S001", "Computer Science");
-        Student s2 = new Student("Daniyar Omarov", "S002", "Big Data Analysis");
-        Student s3 = new Student("Madina Sarsen", "S003", "Software Engineering");
-        Student s4 = new Student("Timur Akhmet", "S004", "Big Data Analysis");
-        Student s5 = new Student("Aigerim Nurlan", "S005", "Cybersecurity");
+        Student s1 = new Student("Masha Mashova", "24B101", "Computer Science");
+        Student s2 = new Student("Misha Mishova", "24B102", "Big Data Analysis");
+        Student s3 = new Student("Mosha Moshova", "24B103", "Software Engineering");
+        Student s4 = new Student("Mesha Meshova", "24B104", "Big Data Analysis");
+        Student s5 = new Student("Musho Mushova", "24B105", "Cybersecurity");
 
-        s1.updateGPA(3.7);
-        s1.addCredits(60);
-        s2.updateGPA(3.1);
-        s2.addCredits(45);
-        s3.updateGPA(3.9);
-        s3.addCredits(75);
-        s4.updateGPA(2.8);
-        s4.addCredits(30);
-        s5.updateGPA(3.5);
-        s5.addCredits(52);
+        s1.updateGPA(3.2);
+        s1.addCredits(48);
+        s2.updateGPA(3.8);
+        s2.addCredits(64);
+        s3.updateGPA(2.9);
+        s3.addCredits(36);
+        s4.updateGPA(3.6);
+        s4.addCredits(70);
+        s5.updateGPA(3.4);
+        s5.addCredits(55);
 
         // testing invalid data
         s4.updateGPA(5.0);

@@ -61,7 +61,7 @@ java Main
 
 Program output:
 
-![output](docs/screenshots/output.png)
+![output](docs/screenshots/outputs.png)
 
 ## Reflection
 

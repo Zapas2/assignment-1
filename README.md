@@ -1,4 +1,4 @@
-# Assignment 1 – Student Management System
+# Assignment 1 – student management system
 
 **Student:** Nurlybay Nurkhat
 **Group:** BDA2605
@@ -6,9 +6,9 @@
 ## Project Overview
 
 This is a simple Java console program for managing students and courses. It has three classes: `Student`, `Course` and `Main`.
-The goal of the project is to practice OOP basics: classes, objects, constructors, encapsulation, getters/setters and arrays of objects.
+The goal of the project is to practice OOP basics
 
-Topics used in the project:
+Topics in the project:
 - data types, variables, conditions and loops
 - classes, constructors and methods
 - private fields with getters and setters (encapsulation)
@@ -40,14 +40,14 @@ Methods:
 - `highestCreditStudent()` – returns the student with the most credits
 - `toString()` – course summary
 
-Course and Student have a **composition** relationship: a course holds an array of Student objects.
+Course and Student have a composition relationship: a course holds an array of Student objects.
 
 ### Main
 Creates 5 students, changes their GPA and credits, prints them, adds them to a course and prints the course results.
 It also has three static methods for array processing:
-- `getTopStudent(Student[] arr)` – student with the highest GPA
-- `countHonors(Student[] arr)` – number of honors students
-- `totalCredits(Student[] arr)` – sum of all credits
+- getTopStudent(Student[] arr) – student with highest GPA
+- countHonors(Student[] arr) – number of honors students
+- totalCredits(Student[] arr) – sum of all credits
 
 ## How to Compile and Run
 
@@ -65,6 +65,6 @@ Program output:
 
 ## Reflection
 
-In this assignment I practiced writing classes in Java and learned how encapsulation works in practice. Making the fields private and using getters and setters means that other classes cannot put wrong data into the object directly, for example the GPA can't be set to 5.0 because `updateGPA` checks it. I also learned how to work with an array of objects and how one class can contain objects of another class (composition).
+Making the fields private and using getters and setters means that other classes cannot put wrong data into the object directly,for example the GPA can't be set to 5.0 because `updateGPA` checks it.one class can contain objects of another class (composition).
 
-The main challenge was handling empty places in the `students` array of the Course class, because if not all places are filled there are `null` values and the program can crash. I fixed it by checking for `null` in the loops. Overall OOP makes the code more organized and easier to change, because each class is responsible for its own data.
+challenges was handling empty places in the `students` array of the Course class,because if not all places are filled there are `null` values and the program can crash.Since i wasn't at classes,the main challenge were GitHub and Java,so at first I had a hard time working with them.For example,Git was not installed on my computer,and some things weren't working,i had github for a long time,but never used so i didnt understand a thing.but I fixed these problems step by step through lectures

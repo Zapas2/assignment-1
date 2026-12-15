@@ -67,4 +67,43 @@ Program output:
 
 Making the fields private and using getters and setters means that other classes cannot put wrong data into the object directly,for example the GPA can't be set to 5.0 because `updateGPA` checks it.one class can contain objects of another class (composition).
 
-challenges was handling empty places in the `students` array of the Course class,because if not all places are filled there are `null` values and the program can crash.Since i wasn't at classes,the main challenge were GitHub and Java,so at first I had a hard time working with them.For example,Git was not installed on my computer,and some things weren't working,i had github for a long time,but never used so i didnt understand a thing.but I fixed these problems step by step through lectures
+challenges was handling empty places in the `students` array of the Course class,because if not all places are filled there are `null` values and the program can crash.Since i wasn't at practice classes,the main challenge were GitHub and Java,so at first I had a hard time working with them.For example,Git was not installed on my computer,and some things weren't working,i had github for a long time,but never used so i didnt understand a thing.but I fixed these problems step by step through lectures
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
